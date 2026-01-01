@@ -394,6 +394,10 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Study-Budy-AI-Info.plist";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Study Budy AI uses your microphone to let you speak study questions aloud.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Study Budy AI needs photo library access to select homework images.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Study Budy AI uses speech recognition to turn your voice into study prompts.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -436,6 +440,10 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Study-Budy-AI-Info.plist";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Study Budy AI uses your microphone to let you speak study questions aloud.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Study Budy AI needs photo library access to select homework images.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Study Budy AI uses speech recognition to turn your voice into study prompts.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
